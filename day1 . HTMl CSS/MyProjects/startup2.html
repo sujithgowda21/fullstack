@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Srujan Pulchar Special</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1e1e2f, #2c2c54);
+    color: white;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ff4d4d;
+    padding: 20px;
+}
+
+.header img {
+    width: 100px;
+}
+
+h1 {
+    margin: 0;
+}
+
+/* SECTION */
+.container {
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* MENU GRID */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: #ffffff;
+    color: black;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+
+button {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #cc0000;
+}
+
+/* FOOTER */
+footer {
+    background-color: #ff4d4d;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <div>
+        <h1>🍽️ Srujan Pulchar Special</h1>
+        <p>Delicious Starters Just For You</p>
+    </div>
+    <img src="https://cdn-icons-png.flaticon.com/512/921/921347.png">
+</div>
+
+<!-- CHICKEN STARTERS -->
+<div class="container">
+    <h2>🍗 Chicken Starters</h2>
+    <div class="menu">
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?chicken65">
+            <h3>Chicken 65</h3>
+            <p class="price">₹210</p>
+            <button>Select</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?chicken-lollipop">
+            <h3>Chicken Lollipop</h3>
+            <p class="price">₹220</p>
+            <button>Select</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?chicken-tikka">
+            <h3>Chicken Tikka</h3>
+            <p class="price">₹250</p>
+            <button>Select</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?chilli-chicken">
+            <h3>Chilli Chicken</h3>
+            <p class="price">₹220</p>
+            <button>Select</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?fried-chicken">
+            <h3>Chicken Fry</h3>
+            <p class="price">₹210</p>
+            <button>Select</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?dragon-chicken">
+            <h3>Dragon Chicken</h3>
+            <p class="price">₹260</p>
+            <button>Select</button>
+        </div>
+
+    </div>
+</div>
+
+<!-- VEG STARTERS -->
+<div class="container">
+    <h2>🌱 Veg Starters</h2>
+    <div class="menu">
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?paneer-tikka">
+            <h3>Paneer Tikka</h3>
+            <p class="price">₹220</p>
+            <button>Select</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?gobi-manchurian">
+            <h3>Gobi Manchurian</h3>
+            <p class="price">₹200</p>
+            <button>Select</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?crispy-corn">
+            <h3>Crispy Corn</h3>
+            <p class="price">₹190</p>
+            <button>Select</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?baby-corn-fry">
+            <h3>Baby Corn Fry</h3>
+            <p class="price">₹200</p>
+            <button>Select</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?aloo-tikki">
+            <h3>Aloo Tikki</h3>
+            <p class="price">₹170</p>
+            <button>Select</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?veg-kebab">
+            <h3>Veg Kebab</h3>
+            <p class="price">₹210</p>
+            <button>Select</button>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Srujan Pulchar Special | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
